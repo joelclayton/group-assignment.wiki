@@ -1,8 +1,7 @@
 Welcome to the group-assignment wiki!
 
-Leader - Noah
-Person who does all the work - Jack
-Retard - joel
+ Noah -
+Person who does all the work jack - joel -
 
 Preferred method of communication:
 Discord and steam
