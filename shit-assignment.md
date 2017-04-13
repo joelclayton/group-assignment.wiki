@@ -19,5 +19,5 @@ jack - 95%
 Noah - 5%
 
 what should a team member do if a planned meeting cant be attended:
-they should leave the group and kill themselves
+not go 
 
